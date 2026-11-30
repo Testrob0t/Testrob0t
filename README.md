@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ricardo Gutierrez
 
-<!--
-**Testrob0t/Testrob0t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student interested in game development.
 
-Here are some ideas to get you started:
+I've been learning Unity and C# by developing small games on my own, researching and solving problems along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- Pong
+- Flappy Bird
+- Space Invaders
+
+## Tools
+
+- Unity
+- C#
+- Visual Studio Code
+
+I'm currently looking for my first opportunity in the game development industry.
