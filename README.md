@@ -7,7 +7,7 @@ I've been learning Unity and C# by developing small games on my own, researching
 ## Projects
 
 - [Pong](https://github.com/Testrob0t/PongProject)
-- Flappy Bird
+- [Flappy Bird](https://github.com/Testrob0t/FlapBird)
 - Space Invaders
   
 ## Tools
